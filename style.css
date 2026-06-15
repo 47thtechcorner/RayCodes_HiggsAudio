@@ -1,0 +1,50 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=JetBrains+Mono&display=swap');
+
+html, body, [data-testid="stAppViewContainer"] {
+    background: #0D1117;
+    color: #E6EDF3;
+    font-family: 'Inter', sans-serif;
+}
+[data-testid="stSidebar"] {
+    background: #161B22;
+    border-right: 1px solid #21262D;
+}
+h1 {
+    background: linear-gradient(135deg, #A855F7, #6366F1);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+.stTextArea textarea {
+    background: #161B22 !important;
+    color: #E6EDF3 !important;
+    border: 1px solid #30363D !important;
+    font-family: 'JetBrains Mono', monospace !important;
+    font-size: 13px !important;
+}
+.stSelectbox > div > div,
+div[data-baseweb="select"] > div {
+    background: #161B22 !important;
+    border-color: #30363D !important;
+    color: #E6EDF3 !important;
+}
+.stButton > button {
+    background: linear-gradient(135deg, #7C3AED, #5B21B6) !important;
+    color: #fff !important;
+    border: none !important;
+    border-radius: 10px !important;
+    width: 100% !important;
+    font-size: 1rem !important;
+    font-weight: 600 !important;
+    box-shadow: 0 4px 20px #7C3AED55 !important;
+    padding: .65rem 2rem !important;
+}
+.stButton > button:hover {
+    box-shadow: 0 8px 30px #7C3AED88 !important;
+}
+.stDownloadButton > button {
+    background: #21262D !important;
+    color: #58A6FF !important;
+    border: 1px solid #30363D !important;
+    border-radius: 8px !important;
+    width: 100% !important;
+}
